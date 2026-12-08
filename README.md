@@ -24,10 +24,10 @@ In my work, I use **Python**, **TypeScript**🐍
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話](https://zenn.dev/harumikun/articles/9b0af8c027cc2d)
 - [夫婦2人とAI2体。4人で暮らすための家族チャット基盤を構築した](https://zenn.dev/harumikun/articles/d77368e9bc9d14)
 - [社内SEとしてDXしてたら、いつの間にかFDEに必要な能力が鍛えられていた話](https://zenn.dev/harumikun/articles/938d2a3cbbfa70)
 - [【ExcelVBA】xlflowアプデ情報: 数式のGit管理、テストFW強化、Docstring対応など](https://zenn.dev/harumikun/articles/34d3e9d0cda52a)
-- [Excel VBAの開発体験をモダン言語並みにアゲる VSCode拡張機能を作りました](https://zenn.dev/harumikun/articles/05274480f07d5f)
 <!-- BLOG-POST-LIST:END -->
 
 ## Stats
