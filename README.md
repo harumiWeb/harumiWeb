@@ -21,6 +21,11 @@ In my work, I use **Python**, **TypeScript**🐍
 
 
 
+## Selected adoption
+
+- **exstruct** — Cited as the dataset foundation for the §3 fine-tuning experiments in OpenAI's "Surprise Masking: Private Data Filtering with Model Likelihoods" (arXiv:2610.22988). [Zenn article](https://zenn.dev/harumikun/articles/9b0af8c027cc2d)
+- **tree-sitter-vba** — Vendored as the VB6/VBA parser (v0.14.5 snapshot) in [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (~49.8k stars), an MCP server for AI agents. See its `THIRD_PARTY.md` and `internal/cbm/vendored/grammars/MANIFEST.md`.
+
 ## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
